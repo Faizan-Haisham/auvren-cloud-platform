@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUVREN | The art of storytelling</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <a class="logo" href="#">AUVREN</a>
+
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#shop">Print Shop</a>
+        <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <p>THE ART OF STORYTELLING</p>
+      <h1>Stories Through Light.</h1>
+      <p>Finding extraordinary moments in ordinary life.</p>
+      <a class="btn" href="#portfolio">Explore Portfolio</a>
+    </section>
+
+    <!-- Photography Collections -->
+    <section id="portfolio" class="portfolio">
+      <p>SELECTED WORK</p>
+      <h2>Through My Lens</h2>
+
+      <div class="collections">
+        <div class="collection street">Street Photography</div>
+
+        <div class="collection portraits">Portraits</div>
+
+        <div class="collection nature">Nature &amp; Landscapes</div>
+
+        <div class="collection travel">Travel</div>
+
+        <div class="collection abstract">Abstract &amp; Artistic</div>
+
+        <div class="collection skyline">Cityscapes</div>
+      </div>
+    </section>
+
+    <!-- Photography Services -->
+    <section id="services" class="catalogue">
+      <p>WORK WITH ME</p>
+      <h2>Photography Services</h2>
+
+      <div id="service-list" class="product-grid"></div>
+    </section>
+
+    <!-- Fine Art Print Shop -->
+    <section id="shop" class="catalogue">
+      <p>ART FOR YOUR SPACE</p>
+      <h2>Fine Art Print Shop</h2>
+
+      <div id="print-list" class="product-grid"></div>
+    </section>
+
+    <section id="cart" class="catalogue">
+      <p>YOUR SELECTION</p>
+      <h2>Shopping Cart</h2>
+
+      <div id="cart-items"></div>
+
+      <div class="cart-summary">
+        <h3>Total: <span id="cart-total">PKR 0</span></h3>
+      </div>
+    </section>
+
+    <section id="checkout" class="catalogue">
+      <p>COMPLETE YOUR ORDER</p>
+      <h2>Checkout</h2>
+
+      <form id="checkout-form">
+        <input
+          type="text"
+          id="customer-name"
+          placeholder="Full Name"
+          required
+        />
+
+        <input
+          type="email"
+          id="customer-email"
+          placeholder="Email Address"
+          required
+        />
+
+        <button type="submit" class="btn">Place Order</button>
+
+        <p id="order-message" role="status"></p>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 AUVREN</p>
+      <p>The art of storytelling.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
