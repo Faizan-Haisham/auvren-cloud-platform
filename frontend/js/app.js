@@ -112,7 +112,7 @@ document.getElementById("checkout-form")
             const result = await response.json();
 
             message.textContent =
-                "Demo order received! ID: " + result.order_id;
+                "Order submitted successfully! ID: " + result.order_id;
 
             cart = {};
             updateCart();

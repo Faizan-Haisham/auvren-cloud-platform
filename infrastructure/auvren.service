@@ -1,0 +1,16 @@
+[Unit]
+Description=AUVREN FastAPI Backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/backend
+ExecStart=/home/ubuntu/auvren-venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000
+Environment=AWS_DEFAULT_REGION=ap-southeast-2
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

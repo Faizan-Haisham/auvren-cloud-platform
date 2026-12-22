@@ -20,7 +20,7 @@ const products = [
         name: "Event Photography",
         category: "service",
         price: 15000,
-        image: null,
+        image:"events.jpg",
         description: "Photography coverage for special occasions."
     },
     {
